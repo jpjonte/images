@@ -1,4 +1,4 @@
-FROM ghcr.io/php/pie:1.6-bin@sha256:f49c15dbb88a7aec373fdb15ab9004bf08958772db3b476c42364e10a8ea416f AS pie
+FROM ghcr.io/php/pie:1.6-bin@sha256:2ca18ec63249ff2d8b9936afeea88ab2e9225041980c16b7ad99ce0fccb014a6 AS pie
 FROM mlocati/php-extension-installer:2@sha256:584fcc217b94a10187367552f6571cd8680ee4bf22bd752f1087a7d55e35e7de AS php-extension-installer
 
 FROM dunglas/frankenphp:1-php8.6-alpine@sha256:0b1a04c35c52056de21f09983a01d7bdfe0c16ee7e66b2f9c238a0c8688e6469
