@@ -2,7 +2,7 @@ name: Build a Docker image (multi-arch)
 
 # Reusable workflow: builds one image multi-arch (amd64+arm64) by digest and
 # publishes the merged manifest. Callers decide WHEN to run it (build.yml on
-# push, rebuild.yml on a weekly schedule), so this workflow itself carries no
+# push, rebuild.yml on a daily schedule), so this workflow itself carries no
 # event/scheduling logic.
 
 on:

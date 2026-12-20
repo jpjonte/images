@@ -1,6 +1,6 @@
-name: Weekly base rebuild
+name: Daily base rebuild
 
-# Rebuilds the php-family and playwright base images weekly so OS security
+# Rebuilds the php-family and playwright base images daily so OS security
 # patches (via the Dockerfiles' `apk upgrade` / `apt-get upgrade`) land
 # without waiting for a code change. A single schedule lives here, so no
 # cron-string disambiguation is needed — contrast build.yml, which owns the
@@ -8,7 +8,7 @@ name: Weekly base rebuild
 
 on:
   schedule:
-    - cron: '0 4 * * 1'   # Mondays 04:00 UTC
+    - cron: '0 7 * * *'   # daily 07:00 UTC, after Renovate's before-6am digest window
   workflow_dispatch:
 
 permissions:

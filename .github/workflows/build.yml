@@ -199,7 +199,7 @@ jobs:
 
   # ── PHP and FrankenPHP (via the reusable _image workflow) ────
   # On push, each is gated independently by change detection; workflow_dispatch
-  # rebuilds all of them. The weekly OS-patch rebuild lives in rebuild.yml.
+  # rebuilds all of them. The daily OS-patch rebuild lives in rebuild.yml.
   php:
     needs: [changes]
     if: |
