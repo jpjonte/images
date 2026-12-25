@@ -1,7 +1,7 @@
 FROM ghcr.io/php/pie:1.6-bin@sha256:884a8acc7c2ead5091d93aa584d2af7f339ece214071c0abc80e0dae29093747 AS pie
 FROM mlocati/php-extension-installer:2@sha256:584fcc217b94a10187367552f6571cd8680ee4bf22bd752f1087a7d55e35e7de AS php-extension-installer
 
-FROM dunglas/frankenphp:1-php8.5-alpine@sha256:3db26f7b7f3de56365789f71444c63d6d8b334f22bf20cde3e1db7db486c3d88
+FROM dunglas/frankenphp:1-php8.5-alpine@sha256:8b15993933947cce4fa9dc1f071f4c97cb58642d5ec7dd72ff8145330ca41dc6
 
 WORKDIR /tmp
 
